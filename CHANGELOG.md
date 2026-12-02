@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-02
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -84,7 +86,8 @@ the notes of the version's GitHub Release.
 - "Show the receiver status" and "Clear the alarm and fault memory" buttons.
 - The state learned from the events is kept across restarts.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.3...v0.1.4
