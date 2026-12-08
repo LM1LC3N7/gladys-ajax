@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Ajax (no logo on the cover)
@@ -90,7 +92,8 @@ the notes of the version's GitHub Release.
 - "Show the receiver status" and "Clear the alarm and fault memory" buttons.
 - The state learned from the events is kept across restarts.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.8...HEAD
+[0.1.8]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-ajax/compare/v0.1.4...v0.1.5
