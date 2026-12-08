@@ -94,6 +94,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://ajax.systems/branding-guidelines/responsible-use-of-brand-assets/ reserves the brand assets to Ajax partners (graphic library via the Partner Portal); trademark notice kept
 - **Missing and orphan devices** (2026-11-20, member JKBS64, /t/11572): a
   hub that reports while its device is not created gets a status and a
   bounded log ("add it from the Discovery tab"); a device left for an

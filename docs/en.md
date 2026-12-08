@@ -249,3 +249,5 @@ Everything stays on your local network: the hub sends its events to Gladys
 only. The account number and the key stay in Gladys (the key as a secret,
 never sent back to the browser). Ajax and Ajax Systems are trademarks of
 Ajax Systems; this integration is not affiliated with Ajax Systems.
+
+Ajax and its logo are trademarks of Ajax Systems. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ajax Systems.

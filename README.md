@@ -120,5 +120,6 @@ topic is added at the first real release only.
 ## License
 
 Apache-2.0, with MIT-licensed parts listed in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Ajax and Ajax Systems are
-trademarks of Ajax Systems; this project is not affiliated with Ajax Systems.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Ajax and its logo are trademarks of Ajax Systems. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ajax Systems.

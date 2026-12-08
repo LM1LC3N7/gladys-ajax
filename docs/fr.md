@@ -272,3 +272,5 @@ Tout reste sur votre réseau local : la centrale envoie ses événements à
 Gladys seulement. Le numéro de compte et la clé restent dans Gladys (la clé
 comme secret, jamais renvoyée au navigateur). Ajax et Ajax Systems sont des
 marques d'Ajax Systems ; cette intégration est sans lien avec Ajax Systems.
+
+Ajax et son logo sont des marques de Ajax Systems. Cette intégration est non officielle, sans lien avec Ajax Systems ni approuvée par Ajax Systems.
